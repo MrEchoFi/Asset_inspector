@@ -199,7 +199,3 @@ Please keep changes aligned with the project's current scope and update this REA
 **MrEchoFi** — [GitHub](https://github.com/MrEchoFi)
 
 Repository: <https://github.com/MrEchoFi/Asset_inspector>
-
-## License
-
-No license file was present in the repository when this README was prepared. Until a license is added, do not assume that the code is available for reuse, redistribution, or modification under an open-source license. Add a `LICENSE` file to communicate the project's intended terms.
